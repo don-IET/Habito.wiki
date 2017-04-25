@@ -19,7 +19,7 @@ Gradle plugin letöltése és beállítása:
 
 Miután megtörtént a rendszer beüzemelése, a localhost:9000-es portján elérhetővé válnak az eredmények. Az alábbi kép szemlélteti a sikeres lefutást. Megtekinthetjük az analízis eredményét, a talált bugok számát és egyéb hibákat.
 
-![](https://scontent-vie1-1.xx.fbcdn.net/v/t35.0-12/17859108_1482670075097439_1219537357_o.png?oh=eab4df525218d3c4c21237582554b180&oe=58EFEC26)
+![](https://drive.google.com/file/d/0B0RRWLmHI4o4cGZVbzh1Q0hPSVU/view?usp=sharing)
 
 
 
