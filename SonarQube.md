@@ -1,8 +1,7 @@
 # SonarQube
 
 ## Ismertető
-
-A SonarQube használatával lehetőségünk nyílik a projektünk kódanalízisére, bugok és sebezhetőségek kiszűrésére.
+A SonarQube egy nyílt forráskódú szoftver minőség menedzsment eszköz, ami lehetővé teszi hogy analizáljuk és mérjük a forráskód minőségét, felderítsük a kódban rejzőző bugokat és sebezhetőségeket.
 
 ## Az integrációhoz felhasznált irodalmak
 
